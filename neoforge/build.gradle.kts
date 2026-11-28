@@ -7,7 +7,7 @@ base {
 }
 
 neoForge {
-    version = "26.2.0.93"
+    version = property("neoforge_version") as String
     mods.create("forceexitonshutdown") {
         sourceSet(sourceSets.main.get())
     }

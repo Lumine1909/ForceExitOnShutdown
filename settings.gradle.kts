@@ -8,7 +8,7 @@ pluginManagement {
 
     plugins {
         id("net.fabricmc.fabric-loom") version providers.gradleProperty("loom_version")
-        id("net.neoforged.moddev") version "2.0.148"
+        id("net.neoforged.moddev") version providers.gradleProperty("moddev_version")
     }
 }
 
