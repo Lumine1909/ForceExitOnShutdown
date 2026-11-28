@@ -1,10 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "forceexitonshutdown",
+  "id": "${modId}",
   "version": "${version}",
-
-  "name": "ForceExitOnShutdown",
-  "description": "Fix minecraft crash on shutdown due to watchdog killing non-daemon thread by adding System.exit(0)",
+  "name": "${name}",
+  "description": "${description}",
   "authors": ["Lumine1909"],
   "contact": {
     "sources": "https://github.com/Lumine1909/ForceExitOnShutdown"
@@ -13,7 +12,7 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "io.github.lumine1909.feos.ForceExitOnShutdown"
+      "io.github.lumine1909.feos.FabricEntrypoint"
     ]
   },
   "mixins": [

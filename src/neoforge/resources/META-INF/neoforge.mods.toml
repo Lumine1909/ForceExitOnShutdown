@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[0,)"
+license="GPLv3"
+
+[[mods]]
+modId="${modId}"
+version="${version}"
+displayName="${name}"
+description="${description}"
+authors = "Lumine1909"
+displayURL = "https://github.com/Lumine1909/ForceExitOnShutdown"
+
+[[mixins]]
+config="forceexitonshutdown.mixins.json"
