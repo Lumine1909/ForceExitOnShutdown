@@ -26,7 +26,7 @@ allprojects {
     }
 }
 
-tasks{
+tasks {
     register<Jar>("universalJar") {
         group = "build"
         description = "Merges the Fabric and NeoForge jars into a universal jar."
@@ -46,4 +46,3 @@ tasks{
         dependsOn("universalJar")
     }
 }
-

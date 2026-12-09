@@ -2,7 +2,8 @@ package io.github.lumine1909.feos;
 
 public final class ForceExitOnShutdown {
 
-    private ForceExitOnShutdown() { }
+    private ForceExitOnShutdown() {
+    }
 
     public static void shutdown() {
         new Thread(() -> {
